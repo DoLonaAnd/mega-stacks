@@ -1,0 +1,8 @@
+[{
+  "modid": "megastacks",
+  "name": "Mega Stacks",
+  "description": "1スタックの最大数を変更する（初期値1280）。64個の物を基準に比例し、16個の物は常にその1/4、1個の物は1個のまま。/megastacks <数> で変更（OP）。ホストと全員に必要。",
+  "version": "1.0.2",
+  "mcversion": "1.10.2",
+  "authorList": ["Claude"]
+}]
